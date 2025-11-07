@@ -1,0 +1,15 @@
+<h2>{{ title }}</h2>
+<p>Product: {{ product.name }} - ₹{{ product.price }}</p>
+
+<ul>
+  <li *ngFor="let color of colors">{{ color }}</li>
+</ul>
+
+<table border="1">
+  <tr>
+    <th>ID</th><th>Name</th><th>Price</th>
+  </tr>
+  <tr *ngFor="let p of products">
+    <td>{{ p.id }}</td><td>{{ p.name }}</td><td>{{ p.price }}</td>
+  </tr>
+</table>
