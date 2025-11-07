@@ -1,0 +1,22 @@
+<h2>{{ title }}</h2>
+
+<p>User Name: {{ user.name }} (Age: {{ user.age }})</p>
+
+<h3>Fruit List</h3>
+<ul>
+  <li *ngFor="let fruit of fruits">{{ fruit }}</li>
+</ul>
+
+<h3>Student Table</h3>
+<table border="1" cellpadding="5">
+  <tr>
+    <th>ID</th>
+    <th>Name</th>
+    <th>Marks</th>
+  </tr>
+  <tr *ngFor="let s of students">
+    <td>{{ s.id }}</td>
+    <td>{{ s.name }}</td>
+    <td>{{ s.marks }}</td>
+  </tr>
+</table>
