@@ -1,0 +1,13 @@
+<h2>{{ title }}</h2>
+<p class="alert alert-warning mb-5">{{ sport.name }} is a {{ sport.type }} sport</p>
+
+<ul class="list-group mb-5">
+  <li *ngFor="let p of players" class="list-group-item">{{ p }}</li>
+</ul>
+
+<table class="table table-bordered mb-5">
+  <tr><th>ID</th><th>Team</th><th>Opponent</th><th>Result</th></tr>
+  <tr *ngFor="let m of matches">
+    <td>{{ m.id }}</td><td>{{ m.team }}</td><td>{{ m.opponent }}</td><td>{{ m.result }}</td>
+  </tr>
+</table>

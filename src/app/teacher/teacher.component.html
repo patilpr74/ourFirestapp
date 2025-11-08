@@ -1,0 +1,13 @@
+<h2>{{ title }}</h2>
+<p class="alert alert-primary mb-5">{{ teacher.name }} teaches {{ teacher.subject }}</p>
+
+<ul class="list-group mb-5">
+  <li *ngFor="let c of classes" class="list-group-item">{{ c }}</li>
+</ul>
+
+<table class="table table-bordered mb-5">
+  <tr><th>ID</th><th>Name</th><th>Subject</th></tr>
+  <tr *ngFor="let t of teachers">
+    <td>{{ t.id }}</td><td>{{ t.name }}</td><td>{{ t.subject }}</td>
+  </tr>
+</table>

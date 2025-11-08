@@ -1,0 +1,13 @@
+<h2>{{ title }}</h2>
+<p class="alert alert-info mb-5">{{ movie.title }} (Rating: {{ movie.rating }})</p>
+
+<ul class="list-group mb-5">
+  <li *ngFor="let c of categories" class="list-group-item">{{ c }}</li>
+</ul>
+
+<table class="table table-bordered mb-5">
+  <tr><th>ID</th><th>Title</th><th>Rating</th></tr>
+  <tr *ngFor="let m of movies">
+    <td>{{ m.id }}</td><td>{{ m.title }}</td><td>{{ m.rating }}</td>
+  </tr>
+</table>

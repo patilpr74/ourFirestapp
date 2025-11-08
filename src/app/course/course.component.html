@@ -1,0 +1,13 @@
+<h2>{{ title }}</h2>
+<p class="alert alert-success mb-5">{{ course.name }} ({{ course.duration }})</p>
+
+<ul class="list-group mb-5">
+  <li *ngFor="let topic of topics" class="list-group-item">{{ topic }}</li>
+</ul>
+
+<table class="table table-bordered mb-5">
+  <tr><th>ID</th><th>Course</th><th>Duration</th></tr>
+  <tr *ngFor="let c of courses">
+    <td>{{ c.id }}</td><td>{{ c.name }}</td><td>{{ c.duration }}</td>
+  </tr>
+</table>
