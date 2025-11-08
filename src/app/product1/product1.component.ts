@@ -6,7 +6,7 @@ import { Component } from '@angular/core';
   styleUrls : [`./product1.component.scss`]
 })
 export class Products1Component {
-  title = 'Component 2: Product Details';
+  title = 'Product Details';
   product = { name: 'Laptop', price: 55000 };
 
   colors :Array<string> = ['Red', 'Green', 'Blue', 'Yellow'];

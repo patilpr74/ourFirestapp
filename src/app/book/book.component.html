@@ -1,0 +1,13 @@
+<h2>{{ title }}</h2>
+<p class="alert alert-success mb-5">{{ book.title }} by {{ book.author }}</p>
+
+<ul class="list-group mb-5">
+  <li *ngFor="let g of genres" class="list-group-item">{{ g }}</li>
+</ul>
+
+<table class="table table-bordered mb-5">
+  <tr><th>ID</th><th>Title</th><th>Price</th></tr>
+  <tr *ngFor="let b of books">
+    <td>{{ b.id }}</td><td>{{ b.title }}</td><td>{{ b.price }}</td>
+  </tr>
+</table>

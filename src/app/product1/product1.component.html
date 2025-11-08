@@ -1,11 +1,11 @@
 <h2>{{ title }}</h2>
-<p>Product: {{ product.name }} - ₹{{ product.price }}</p>
+<p class="alert alert-success mb-5">Product: {{ product.name }} - ₹{{ product.price }}</p>
 
-<ul>
-  <li *ngFor="let color of colors">{{ color }}</li>
+<ul class="list-group mb-5">
+  <li *ngFor="let color of colors" class="list-group-item">{{ color }}</li>
 </ul>
 
-<table border="1">
+<table class="table table-bordered mb-5">
   <tr>
     <th>ID</th><th>Name</th><th>Price</th>
   </tr>

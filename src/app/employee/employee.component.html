@@ -1,0 +1,15 @@
+<h2>{{ title }}</h2>
+<p class="alert alert-success mb-5">{{ employee.name }} works as {{ employee.position }}</p>
+
+<ul class="list-group mb-5">
+  <li *ngFor="let dept of departments" class="list-group-item">{{ dept }}</li>
+</ul>
+
+<table class="table table-bordered mb-5">
+  <tr>
+    <th>ID</th><th>Name</th><th>Salary</th>
+  </tr>
+  <tr *ngFor="let e of employees">
+    <td>{{ e.id }}</td><td>{{ e.name }}</td><td>{{ e.salary }}</td>
+  </tr>
+</table>

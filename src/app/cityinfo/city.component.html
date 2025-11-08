@@ -1,0 +1,13 @@
+<h2>{{ title }}</h2>
+<p class="alert alert-success mb-5">City: {{ city.name }} (Population: {{ city.population }})</p>
+
+<ul class="list-group mb-5">
+  <li *ngFor="let c of cities" class="list-group-item">{{ c }}</li>
+</ul>
+
+<table class="table table-bordered mb-5">
+  <tr><th>ID</th><th>Name</th><th>State</th></tr>
+  <tr *ngFor="let cd of cityData">
+    <td>{{ cd.id }}</td><td>{{ cd.name }}</td><td>{{ cd.state }}</td>
+  </tr>
+</table>

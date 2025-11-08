@@ -5,13 +5,21 @@ import { AppComponent } from './app.component';
 import { ProductComponent } from './product/product.component';
 import { FirstComponent } from './fruits/fruits.component';
 import { Products1Component } from './product1/product1.component';
+import { Component3Component } from './employee/employee.component';
+import { Component4Component } from './carinfo/carinfo.component';
+import { Component5Component } from './cityinfo/city.component';
+import { Component6Component } from './book/book.component';
 
 @NgModule({
   declarations: [
     AppComponent,
     ProductComponent,
     FirstComponent,
-    Products1Component
+    Products1Component,
+    Component3Component,
+    Component4Component,
+    Component5Component,
+    Component6Component
   ],
   imports: [
     BrowserModule

@@ -6,7 +6,7 @@ import { Component } from '@angular/core';
   styleUrls: ['./fruits.component.scss']
 })
 export class FirstComponent{
-  title: string = 'Welcome to Component 1';
+  title: string = 'Fruits';
   user = { name: 'Alice', age: 25 };
 
   fruits: Array<string> = ['Apple', 'Banana', 'Cherry', 'Mango'];

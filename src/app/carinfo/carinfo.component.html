@@ -1,0 +1,13 @@
+<h2>{{ title }}</h2>
+<p class="alert alert-success mb-5">Car Model: {{ car.model }} ({{ car.year }})</p>
+
+<ul class="list-group mb-5">
+  <li *ngFor="let brand of brands" class="list-group-item">{{ brand }}</li>
+</ul>
+
+<table class="table table-bordered mb-5">
+  <tr><th>ID</th><th>Brand</th><th>Price</th></tr>
+  <tr *ngFor="let c of cars">
+    <td>{{ c.id }}</td><td>{{ c.brand }}</td><td>{{ c.price }}</td>
+  </tr>
+</table>
